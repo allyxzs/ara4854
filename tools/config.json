@@ -1,0 +1,33 @@
+{
+ "n": 4854,
+ "name": "Uniforms & Workwear Curator",
+ "function": "uniforms & workwear curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#8ecae6",
+ "layout": "vitrine",
+ "port": 48540,
+ "defaults": [
+  30.0,
+  7.5,
+  2.0,
+  6.0
+ ],
+ "result": [
+  22.5,
+  3.75,
+  19.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (uniforms and workwear sets)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M42 20 h36 l16 24 -14 10 v48 H40 V54 L26 44 Z\" fill=\"none\" stroke=\"#8ecae6\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M40 76 h40 M50 90 h8 M64 90 h8\" stroke=\"#8ecae6\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
